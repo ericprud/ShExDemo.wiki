@@ -1,0 +1,3 @@
+validate() returns a ES6 Promise returning:
+* resolve(): RDF.Result
+* reject(): ...
